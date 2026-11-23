@@ -1,0 +1,14 @@
+src/live-visitors.tsx
+  h_d76ceef5a88fa0 1-2,12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1246a7365599ab45aac286f6e806436553b69f04",
+  "prompts": {},
+  "humans": {
+    "h_d76ceef5a88fa0": {
+      "author": "Taras Shynkarenko <taras.shinkarenko@gmail.com>"
+    }
+  }
+}
