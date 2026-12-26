@@ -17,7 +17,7 @@
     {
       "name": "apiKey",
       "title": "API Key",
-      "description": "Create a key at flowsery.com/api-tokens. A workspace key covers every website, and a website key covers one.",
+      "description": "Create an API token at flowsery.com/api-tokens. It covers every website in one account. A website key works too, and covers one website.",
       "placeholder": "flow_...",
       "type": "password",
       "required": true
