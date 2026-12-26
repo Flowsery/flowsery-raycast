@@ -4,10 +4,10 @@ Check traffic and the bugs your visitors hit from Raycast, using your [Flowsery]
 
 ## Setup
 
-1. Open [API Tokens](https://flowsery.com/api-tokens) in Flowsery and create a key.
-2. Run any Flowsery command in Raycast and paste the key when asked.
+1. Open [API Tokens](https://flowsery.com/api-tokens) in Flowsery and create an API token.
+2. Run any Flowsery command in Raycast and paste the token when asked.
 
-A workspace key covers every website in the account. A website key covers one website. Changing an issue's status needs a role that can edit Flowsery data.
+An API token covers every website in one account. A website key works too, and covers one website. Changing an issue's status needs a role that can edit Flowsery data.
 
 ## Commands
 
